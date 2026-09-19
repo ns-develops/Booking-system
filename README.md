@@ -1,4 +1,4 @@
-# Studio Lund — bokningssystem
+# Bokningssystem
 
 Ett fullstack-bokningssystem för tidsbokning hos en (fiktiv) frisör- och skönhetssalong.
 
