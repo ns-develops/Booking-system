@@ -1,6 +1,6 @@
 # Bokningssystem
 
-Ett fullstack-bokningssystem för tidsbokning hos en (fiktiv) frisör- och skönhetssalong.
+Ett fullstack-bokningssystem för tidsbokning
 
 - **server/** — Node + Express API, SQLite-databas (via better-sqlite3), ingen extern databasserver behövs
 - **client/** — React + Vite, bokningsflöde för kund + enkel adminvy
